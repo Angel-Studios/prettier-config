@@ -56,9 +56,9 @@ $ yarn add --dev eslint-config-prettier eslint-plugin-prettier
 }
 ```
 
-### Setup lint-stages / husky
+### Setup lint-staged / husky
 
-Follow the steps below to setup lint-staged / husky and enable prettier running on every commit!
+Follow the steps below to set up lint-staged / husky and enable prettier running on every commit!
 
 https://github.com/okonet/lint-staged
 
